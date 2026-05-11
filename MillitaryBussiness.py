@@ -32,4 +32,4 @@ if st.button("Hitung Estimasi"):
     st.metric("Total Modal Produksi", f"$ {modal}")
     st.info (f"Dengan Pesanan sebesar {jumlah} kita mendapatkan keutungan Bersih sebesar {profit} USD")
 
-    
+    print("44")
